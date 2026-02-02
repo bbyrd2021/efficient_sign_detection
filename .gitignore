@@ -89,6 +89,10 @@ Thumbs.db
 # Email draft (personal)
 professor_email.txt
 
+# Documentation helpers (internal use only)
+README_BADGES.md
+GITHUB_CHECKLIST.md
+
 # Coverage
 htmlcov/
 .coverage
