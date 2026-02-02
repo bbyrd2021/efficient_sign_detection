@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Experiments and outputs
+experiments/
+checkpoints/
+runs/
+outputs/
+
+# TensorBoard
+logs/
+tensorboard/
+
+# Data
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+samples/*.jpg
+samples/*.jpeg
+samples/*.png
+!samples/.gitkeep
+
+# Results (keep structure, exclude large files)
+results/visualizations/*.png
+results/visualizations/*.jpg
+results/statistics/*.json
+!results/.gitkeep
+!results/visualizations/.gitkeep
+!results/statistics/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Email draft (personal)
+professor_email.txt
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# pytest
+.pytest_cache/
